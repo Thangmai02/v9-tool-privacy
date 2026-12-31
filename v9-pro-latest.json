@@ -1,6 +1,6 @@
 {
-    "version":  "2.0.2",
-    "url":  "https://github.com/Thangmai02/v9-tool-privacy/releases/download/pro-v2.0.2/V9-Studio-PRO-2.0.2-setup.exe",
-    "publishedAt":  "2026-12-26",
-    "notes":  "V9 Studio PRO v2.0.2:\n- Nang cap toan dien UI/UX 10 phan he: sua loi cat day man hinh, bo cuon long nhau, phan cap 3 tang tab/CTA ro net, sua phim tat Ctrl+, va nut long nhau.\n- He thong Care Camp 2 che do (Camp Test 1 nhom \u0026 Camp Vit nhieu nhom \u003e1 cho ca ABO/CBO) + Trinh tu them/xoa quy tac cat lo mo rong voi 10 chi so Meta \u0026 Khoa bao ve tung dong.\n- Toi uu toc do tai Camp nhanh hon voi SQLite cache va Phase-1 streaming."
+    "version":  "2.0.3",
+    "url":  "https://github.com/Thangmai02/v9-tool-privacy/releases/download/pro-v2.0.3/V9-Studio-PRO-2.0.3-setup.exe",
+    "publishedAt":  "2026-12-31",
+    "notes":  "1. Thêm Caption riêng cho từng bài ngay trong chế độ Soạn riêng từng Page (để trống tự dùng Caption của Page). 2. Thêm nút Đưa sang 1 Chạm ở cả 3 tab Ghép Video."
 }
